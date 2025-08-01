@@ -1,0 +1,22 @@
+* {     margin: 0;     padding: 0;     box-sizing: border-box;                                       
+
+} body {     background-color: black;     display: flex;     align-items: center;     justify-content: center;     gap:30px;     flex-direction:column ; 
+} 
+#logo 
+{height: 300px;     width: 300px; 
+} h1{     color: white; 
+} 
+#name {     color: rgb(238, 39, 238); 
+} 
+#va {     color: rgb(31, 79, 226);     font-size: 45px; 
+} 
+#voice {    height: 160px;    width: 160px;     display: none; 
+} 
+#btn {     width: 30%;     height: 45px; background: linear-gradient(to right, rgb(21,145,207),rgb(201,41,116)); border-radius: 30px 30px 30px 30px; display: flex; align-items: center; justify-content: center; gap:10px; font-size:20px; color: white; 
+box-shadow:2px 2px 10px rgb(21,145,207),2px 2px 10px rgb(201,41,116) ; transition: all 0.5s; cursor: pointer; 
+} 
+#btn:hover 
+{     box-shadow:2px 2px 20px rgb(21,145,207),2px 2px 20px rgb(201,41,116) ;     letter-spacing: 2px; 
+ 
+} 
+   
